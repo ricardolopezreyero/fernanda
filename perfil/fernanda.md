@@ -113,3 +113,4 @@ Coca-Cola, PepsiCo, Nestlé, Heineken, Unilever) y hoy **marketing de una telco 
 
 - 5-dic-2026 · CV rediseñado v1 (2 páginas, inglés) · `cv/index.html` → `entregables/`
 - 5-dic-2026 · Puesto que más le pagaría: **Head of Retail Media / Commercial Director de una red de retail media**, MXN 180K–220K de base · [`puesto-ideal.md`](puesto-ideal.md)
+- 5-dic-2026 · Búsqueda inversa: 19 empresas objetivo con vacantes y ligas de carreras · [`empresas-objetivo.md`](empresas-objetivo.md); contactos de entrada en `privado/contactos-entrada.md` (no se sube)
