@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  CV · Fernanda García Reyero · 2026
+  Diseño y código: Ricardo López Reyero (RLR)
+  rev 181218 · build eye
+  ============================================================
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernanda García Reyero · CV 2026</title>
+<meta name="description" content="Fernanda García Reyero — Marketing & Commercial Leader. Enterprise accounts, retail media and revenue growth.">
+<meta name="build" content="eye">
+<meta name="rev" content="181218">
+<style>
+/* RLR · tipografías locales (se sirven desde el propio repo) */
+@font-face{font-family:"Fraunces";src:url(assets/fonts/fraunces-latin.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:block}
+@font-face{font-family:"Fraunces";src:url(assets/fonts/fraunces-latin-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:block}
+@font-face{font-family:"Inter";src:url(assets/fonts/inter-latin.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:block}
+
+/* RLR · sistema de marca */
+:root{
+  --paper:#FBF7F1;
+  --sand:#F1E8DC;
+  --sand-2:#E6D8C6;
+  --ink:#221C18;
+  --ink-2:#4A403A;
+  --mute:#8A7D72;
+  --line:#E2D6C7;
+  --clay:#B0563A;
+  --clay-2:#C9784F;
+  --espresso:#2A211C;
+  --cream:#F6EEE3;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:#D9D2C9;font-family:var(--sans);color:var(--ink);font-size:8.4pt;line-height:1.45;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01","cv11"}
+.page{width:8.5in;height:11in;margin:28px auto;background:var(--paper);position:relative;overflow:hidden;box-shadow:0 20px 60px rgba(34,28,24,.18)}
+@media print{
+  body{background:none}
+  .page{margin:0;box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+.serif{font-family:var(--serif)}
+b,strong{font-weight:600;color:var(--ink)}
+
+/* ---------- barra superior ---------- */
+.topbar{position:absolute;top:0;left:0;right:0;height:.5in;padding:0 .55in;display:flex;align-items:center;justify-content:space-between;font-size:6.6pt;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.topbar .mark{display:flex;align-items:center;gap:9px;color:var(--ink);letter-spacing:.24em;font-weight:500}
+.topbar .rule{flex:1;height:1px;background:var(--line);margin:0 16px}
+.mono{width:22px;height:22px;flex:none;text-transform:none;letter-spacing:0}
+
+/* ---------- hero ---------- */
+.hero{position:absolute;top:.7in;left:.55in;right:.55in;height:2.85in;display:grid;grid-template-columns:1fr 2.28in;gap:.3in}
+.eyebrow{font-size:6.8pt;letter-spacing:.26em;text-transform:uppercase;color:var(--clay);font-weight:600;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:1.2px;background:var(--clay)}
+.name{font-family:var(--serif);font-weight:380;font-size:46pt;line-height:.9;letter-spacing:-.025em;margin-top:.15in;color:var(--ink);font-variation-settings:"opsz" 144}
+.name em{display:block;font-style:italic;font-weight:300;color:var(--clay);letter-spacing:-.02em}
+.tagline{font-family:var(--serif);font-style:italic;font-size:12.5pt;font-weight:350;color:var(--ink-2);margin-top:.14in;line-height:1.25}
+.tagline span{color:var(--clay)}
+.focus{display:flex;flex-wrap:nowrap;gap:4px;margin-top:.15in}
+.focus span{font-size:6.3pt;letter-spacing:.04em;font-weight:500;color:var(--ink-2);border:1px solid var(--sand-2);border-radius:20px;padding:3px 7px;white-space:nowrap;background:rgba(255,255,255,.5)}
+.contact{display:flex;gap:16px;margin-top:.16in;font-size:7.6pt;color:var(--ink-2)}
+.contact div{display:flex;align-items:center;gap:6px}
+.contact svg{width:11px;height:11px;stroke:var(--clay);fill:none;stroke-width:1.6;flex:none}
+
+.portrait{position:relative;height:100%}
+.arch-bg{position:absolute;right:-8px;top:-8px;width:2.0in;height:2.72in;border:1px solid var(--clay-2);border-radius:1.1in 1.1in 4px 4px;opacity:.55}
+.arch{position:absolute;right:8px;top:8px;width:2.0in;height:2.72in;border-radius:1.1in 1.1in 4px 4px;overflow:hidden;background:var(--sand)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.badge{position:absolute;left:-.12in;bottom:-.08in;width:1.08in;height:1.08in}
+
+/* ---------- resumen ---------- */
+.summary{position:absolute;top:3.66in;left:.55in;right:.55in;display:grid;grid-template-columns:1.32in 1fr;gap:.3in;align-items:start}
+.label{font-size:6.5pt;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);font-weight:600;padding-top:3px}
+.label i{font-style:normal;color:var(--clay);margin-right:6px;font-family:var(--serif);font-size:8.5pt;letter-spacing:0}
+.summary p{font-family:var(--serif);font-size:10.2pt;line-height:1.48;color:var(--ink-2);font-weight:350}
+.summary p b{font-weight:550;color:var(--ink)}
+
+/* ---------- impacto ---------- */
+.impact{position:absolute;top:4.62in;left:0;right:0;height:1.14in;background:var(--espresso);color:var(--cream);display:grid;grid-template-columns:1.32in repeat(4,1fr);gap:0;padding:0 .55in;align-items:center}
+.impact .label{color:#B9A897;padding:0}
+.impact .label i{color:var(--clay-2)}
+.metric{padding:0 .14in;border-left:1px solid rgba(246,238,227,.14);height:.72in;display:flex;flex-direction:column;justify-content:center}
+.metric .n{font-family:var(--serif);font-size:25pt;font-weight:350;line-height:1;letter-spacing:-.02em;color:#FFF7EC;font-variation-settings:"opsz" 144}
+.metric .n sup{font-family:var(--sans);font-size:6pt;letter-spacing:.14em;font-weight:600;color:var(--clay-2);vertical-align:top;margin-left:3px;position:relative;top:3px}
+.metric .d{font-size:6.8pt;line-height:1.35;color:#D8CBBB;margin-top:6px}
+.metric .d em{font-style:normal;color:var(--clay-2);font-weight:600}
+
+/* ---------- experiencia ---------- */
+.section{position:absolute;left:.55in;right:.55in}
+.sec-head{display:grid;grid-template-columns:1.32in 1fr;gap:.3in;align-items:end;margin-bottom:.12in}
+.sec-head h2{font-family:var(--serif);font-weight:350;font-size:17pt;letter-spacing:-.01em;line-height:1;color:var(--ink);display:flex;align-items:baseline;gap:12px}
+.sec-head h2::after{content:"";flex:1;height:1px;background:var(--line);transform:translateY(-4px)}
+.job{display:grid;grid-template-columns:1.32in 1fr;gap:.3in;padding:.11in 0 .12in;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0}
+.job>div{min-width:0}
+.when{font-family:var(--serif);font-size:10.5pt;font-weight:400;color:var(--ink);line-height:1.1;font-variation-settings:"opsz" 36}
+.when span{color:var(--clay)}
+.co{font-size:6.6pt;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink-2);margin-top:7px;line-height:1.4}
+.sector{font-size:6.8pt;color:var(--mute);margin-top:3px;line-height:1.35}
+.role{font-family:var(--serif);font-size:11.6pt;font-weight:500;line-height:1.15;color:var(--ink);letter-spacing:-.005em}
+.role small{font-family:var(--sans);font-size:7pt;font-weight:500;color:var(--mute);letter-spacing:.02em;margin-left:6px}
+ul.b{list-style:none;margin-top:6px}
+ul.b li{position:relative;padding-left:13px;margin-top:2.6px;color:var(--ink-2)}
+ul.b li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:1.2px;background:var(--clay)}
+.hl{background:linear-gradient(transparent 58%, rgba(201,120,79,.22) 58%);font-weight:600;color:var(--ink);padding:0 1px}
+
+.brands{margin-top:.09in;background:var(--sand);border-radius:6px;padding:7px 11px 8px;display:flex;align-items:center;gap:12px}
+.brands .t{font-size:6pt;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--clay);white-space:nowrap}
+.brands .w{font-family:var(--serif);font-size:8.4pt;color:var(--ink);line-height:1.5;font-weight:420}
+.brands .w span{white-space:nowrap}
+.brands .w{flex:1;min-width:0;display:flex;flex-wrap:wrap;column-gap:0;row-gap:0}
+.brands .w i{font-style:normal;color:var(--clay-2);margin:0 5px}
+.clients{margin-top:6px;font-size:7pt;color:var(--mute)}
+.clients b{font-size:6.2pt;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);font-weight:700;margin-right:6px}
+.clients span{font-family:var(--serif);font-style:italic;font-size:8.2pt;color:var(--ink-2)}
+
+/* ---------- pie ---------- */
+.foot{position:absolute;bottom:0;left:0;right:0;height:.46in;padding:0 .55in;display:flex;align-items:center;justify-content:space-between;font-size:6.4pt;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.foot .pg{font-family:var(--serif);font-size:9pt;letter-spacing:0;text-transform:none;color:var(--ink)}
+.foot .pg span{color:var(--mute)}
+
+/* ---------- página 2 ---------- */
+.arc{position:absolute;top:.72in;left:.55in;right:.55in}
+.arc-row{display:grid;grid-template-columns:1.32in 1fr;gap:.3in;align-items:start}
+.arc-title{font-family:var(--serif);font-size:15pt;font-weight:350;line-height:1.05;color:var(--ink)}
+.arc-title em{font-style:italic;color:var(--clay)}
+.bar{display:flex;height:.3in;border-radius:4px;overflow:hidden;margin-top:2px}
+.bar div{display:flex;align-items:center;padding:0 7px;font-size:6.2pt;letter-spacing:.06em;font-weight:600;white-space:nowrap;color:var(--ink)}
+.ticks{display:flex;margin-top:5px}
+.ticks div{font-family:var(--serif);font-size:7.6pt;color:var(--ink-2)}
+.ticks div:last-child{text-align:right}
+.arc-note{font-size:7pt;color:var(--mute);margin-top:6px;font-style:normal}
+.arc-note b{color:var(--ink-2);font-weight:600}
+
+.p2{position:absolute;top:1.82in;left:.55in;right:.55in;bottom:1.16in;display:grid;grid-template-columns:1fr 2.18in;gap:.32in}
+.p2 .main .sec-head{grid-template-columns:1fr}
+.p2 .job{grid-template-columns:1.02in 1fr;gap:.22in}
+.side{background:var(--sand);border-radius:8px;padding:.2in .2in .18in;margin-top:.02in}
+.side h3{font-size:6.4pt;letter-spacing:.24em;text-transform:uppercase;color:var(--clay);font-weight:700;margin-bottom:7px;display:flex;align-items:center;gap:8px}
+.side h3::after{content:"";flex:1;height:1px;background:var(--sand-2)}
+.side .blk{margin-bottom:.16in}
+.side .blk:last-child{margin-bottom:0}
+.grp{margin-bottom:7px}
+.grp .g{font-family:var(--serif);font-size:8.6pt;font-weight:500;color:var(--ink);margin-bottom:3px}
+.chips{display:flex;flex-wrap:wrap;gap:3px}
+.chips span{font-size:6.5pt;background:var(--paper);border:1px solid var(--sand-2);border-radius:20px;padding:2px 7px;color:var(--ink-2);line-height:1.35}
+.chips.ai span{background:var(--espresso);color:var(--cream);border-color:var(--espresso)}
+.side p{font-size:7.2pt;color:var(--ink-2);line-height:1.45}
+.edu{margin-bottom:7px}
+.edu .t{font-family:var(--serif);font-size:8.8pt;font-weight:500;color:var(--ink);line-height:1.2}
+.edu .s{font-size:6.9pt;color:var(--mute);margin-top:1px}
+.edu .s span{color:var(--clay);font-weight:600}
+.lang{display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;border-bottom:1px dashed var(--sand-2)}
+.lang:last-child{border-bottom:0}
+.lang .l{font-family:var(--serif);font-size:9pt;color:var(--ink)}
+.lang .v{font-size:6.6pt;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600}
+
+.closing{position:absolute;left:0;right:0;bottom:.46in;height:.56in;background:var(--espresso);color:var(--cream);padding:0 .55in;display:flex;align-items:center;justify-content:space-between}
+.closing .q{font-family:var(--serif);font-style:italic;font-size:14pt;font-weight:300;color:#FFF7EC}
+.closing .q span{color:var(--clay-2)}
+.closing .c{display:flex;gap:16px;font-size:7.4pt;color:#D8CBBB}
+.closing .c div{display:flex;align-items:center;gap:6px}
+.closing svg{width:11px;height:11px;stroke:var(--clay-2);fill:none;stroke-width:1.6}
+</style>
+</head>
+<body data-k="eye" data-rev="181218">
+
+<!-- RLR · iconos y monograma reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.2l1.6 4.3-2.2 1.5a11 11 0 0 0 7.1 7.1l1.5-2.2 4.3 1.6V19a1.8 1.8 0 0 1-1.9 1.8A16.6 16.6 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="mono" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20.5" fill="none" stroke="#B0563A" stroke-width="1.2"/><text x="22" y="27.6" text-anchor="middle" font-family="Fraunces" font-style="italic" font-size="16.5" font-weight="400" fill="#221C18">fgr</text></symbol>
+  </defs>
+</svg>
+
+<!-- ======================= PÁGINA 1 ======================= -->
+<section class="page">
+  <header class="topbar">
+    <div class="mark"><svg class="mono"><use href="#mono"/></svg>Fernanda García Reyero</div>
+    <div class="rule"></div>
+    <div>Curriculum Vitae · 2026</div>
+  </header>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Marketing &amp; Commercial Leader</div>
+      <h1 class="name">Fernanda<em>García Reyero</em></h1>
+      <p class="tagline">Long-term partnerships.<br><span>Measurable growth.</span></p>
+      <div class="focus">
+        <span>Enterprise Accounts</span><span>Retail Media</span><span>B2B Marketing</span><span>Revenue Growth</span><span>Client Strategy</span>
+      </div>
+      <div class="contact">
+        <div><svg><use href="#i-mail"/></svg>fer.garcia.reyero@gmail.com</div>
+        <div><svg><use href="#i-phone"/></svg>+52 871 743 2308</div>
+        <div><svg><use href="#i-pin"/></svg>Mexico City</div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="arch-bg"></div>
+      <div class="arch"><img src="assets/foto.jpg" alt="Fernanda García Reyero"></div>
+      <!-- RLR · sello (fuente: assets/sello-14.svg) -->
+      <img class="badge" src="assets/sello-14.png" alt="">
+    </div>
+  </div>
+
+  <div class="summary">
+    <div class="label"><i>—</i>Profile</div>
+    <p>Senior commercial and marketing leader with <b>14+ years</b> growing enterprise accounts across <b>technology, telco, retail media and CPG</b>. I sit at the intersection of brand, agency and platform — turning client needs into campaigns and solutions that drive <b>retention, expansion and recurring revenue</b>.</p>
+  </div>
+
+  <div class="impact">
+    <div class="label"><i>—</i>Impact</div>
+    <div class="metric"><div class="n">$1.1M+<sup>USD</sup></div><div class="d">Recurring revenue from upsell initiatives · <em>Rappi</em></div></div>
+    <div class="metric"><div class="n">$800K<sup>USD</sup></div><div class="d">Coca-Cola campaign that delivered <em>+33% sales</em></div></div>
+    <div class="metric"><div class="n">$500K<sup>USD/MO</sup></div><div class="d">Monthly revenue through targeted O2O pipelines</div></div>
+    <div class="metric"><div class="n">+30%</div><div class="d">Regional sales growth on the account · <em>Kellogg's</em></div></div>
+  </div>
+
+  <div class="section" style="top:6.06in">
+    <div class="sec-head"><div class="label"><i>01</i>Experience</div><h2>Where I've grown brands</h2></div>
+
+    <article class="job">
+      <div>
+        <div class="when">2024 <span>—</span> 2026</div>
+        <div class="co">Directo Telecom</div>
+        <div class="sector">B2B telecom &amp; AI solutions</div>
+      </div>
+      <div>
+        <div class="role">Marketing Head</div>
+        <ul class="b">
+          <li>Led the marketing strategy and integrated digital + traditional campaigns positioning Directo as a leading <b>B2B communications and AI solutions</b> provider in regional and international markets.</li>
+          <li>Partnered with enterprise clients to map business needs and translate them into scalable communication and AI solutions.</li>
+          <li>Ran <b>executive business reviews</b> with strategic stakeholders and built retention, expansion and satisfaction strategies with sales, product and operations.</li>
+          <li>Turned customer behavior and campaign performance data into growth opportunities.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job">
+      <div>
+        <div class="when">2023 <span>—</span> 2024</div>
+        <div class="co">Rappi</div>
+        <div class="sector">Retail media · O2O<br>Retail Ads &amp; Innovation</div>
+      </div>
+      <div>
+        <div class="role">Online Ads Lead, Mexico</div>
+        <ul class="b">
+          <li>Built O2O commercial strategies reaching <span class="hl">$500K USD in monthly revenue</span> through targeted pipelines.</li>
+          <li>Designed a custom solution for Coca-Cola: an <span class="hl">$800K USD campaign with +33% sales growth</span>.</li>
+          <li>Drove upsell initiatives that generated <span class="hl">$1.1M+ USD in recurring revenue</span>.</li>
+          <li>Managed a <b>Tier-1 enterprise portfolio</b> across CPG and Retail, with cross-category campaigns in food, beverages, pharma, beauty and non-traditional advertising.</li>
+          <li>Led strategic workshops with executives and enabled commercial teams across business units, improving adoption of new ad products alongside product, operations and analytics.</li>
+        </ul>
+        <div class="brands">
+          <div class="t">Tier-1 portfolio</div>
+          <div class="w"><span>Coca-Cola</span><i>·</i><span>PepsiCo</span><i>·</i><span>Nestlé</span><i>·</i><span>Kellogg's</span><i>·</i><span>Unilever</span><i>·</i><span>Heineken</span><i>·</i><span>AB InBev</span><i>·</i><span>Mars</span><i>·</i><span>L'Oréal</span><i>·</i><span>Beiersdorf</span><i>·</i><span>Barcel</span><i>·</i><span>Warner</span><i>·</i><span>Cinépolis</span><i>·</i><span>Chirey</span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <footer class="foot">
+    <div>Fernanda García Reyero · Marketing &amp; Commercial Leader</div>
+    <div class="pg">01 <span>/ 02</span></div>
+  </footer>
+</section>
+
+<!-- ======================= PÁGINA 2 ======================= -->
+<section class="page">
+  <header class="topbar">
+    <div class="mark"><svg class="mono"><use href="#mono"/></svg>Fernanda García Reyero</div>
+    <div class="rule"></div>
+    <div>Experience, continued</div>
+  </header>
+
+  <!-- RLR · arco de carrera, proporcional a los años -->
+  <div class="arc">
+    <div class="arc-row">
+      <div class="arc-title">Career <em>arc</em></div>
+      <div>
+        <div class="bar">
+          <div style="flex:2;background:#EFE5D8">Publishing</div>
+          <div style="flex:2;background:#E6D8C6">Real estate</div>
+          <div style="flex:5;background:#DDBFA5">Agency · FMCG (Kellogg's)</div>
+          <div style="flex:1;background:#D49A78">Digital</div>
+          <div style="flex:1.5;background:#C9784F;color:#FFF7EC">Retail media</div>
+          <div style="flex:2;background:#2A211C;color:#FFF7EC">Telco &amp; AI</div>
+        </div>
+        <div class="ticks">
+          <div style="flex:2">2012</div><div style="flex:2">2014</div><div style="flex:5">2017</div><div style="flex:1">2022</div><div style="flex:1.5">2023</div><div style="flex:1.2">2024</div><div style="flex:.8">2026</div>
+        </div>
+        <div class="arc-note">From selling media, to serving brands from the agency side, to selling media to brands at scale — and now <b>leading marketing for B2B technology</b>.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="p2">
+    <div class="main">
+      <div class="sec-head"><div class="label"><i>01</i>Experience · continued</div></div>
+
+      <article class="job">
+        <div>
+          <div class="when">2022</div>
+          <div class="co">Alkemy</div>
+          <div class="sector">Enabling Evolution · digital agency</div>
+        </div>
+        <div>
+          <div class="role">Digital Marketing Project Manager Sr.</div>
+          <ul class="b">
+            <li>Planned and executed digital communication strategies that lifted <span class="hl">brand visibility and engagement by 35%</span>.</li>
+            <li>Coordinated multidisciplinary teams — planning, creative, media, IT, BI and data — while managing client expectations, timelines and priorities.</li>
+            <li>Optimized paid and social media from performance data to maximize ROI.</li>
+          </ul>
+          <div class="clients"><b>Clients</b><span>Sports World · Parma · Liomont</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <div class="when">2017 <span>—</span> 2022</div>
+          <div class="co">Pauta Creativa</div>
+          <div class="sector">In-plant at Kellogg's</div>
+        </div>
+        <div>
+          <div class="role">Project Manager Sr.</div>
+          <ul class="b">
+            <li>Managed a five-year relationship with one of the world's largest FMCG companies, leading communication with regional executive stakeholders.</li>
+            <li>Identified and executed new business opportunities that contributed to <span class="hl">a 30% increase in regional sales</span>.</li>
+            <li>Opened <b>new client accounts in LATAM</b> and launched e-commerce and product initiatives.</li>
+            <li>Ran e-commerce and digital campaigns that grew site traffic and conversion; optimized online store content with international teams.</li>
+          </ul>
+          <div class="clients"><b>Brands</b><span>Zucaritas · Choco Krispis · Froot Loops · Corn Pops</span></div>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <div class="when">2014 <span>—</span> 2016</div>
+          <div class="co">Orange Investments</div>
+          <div class="sector">Commercial real estate</div>
+        </div>
+        <div>
+          <div class="role">Commercial Management</div>
+          <ul class="b">
+            <li>Led commercial real estate management: investor prospecting, client development and relationship building.</li>
+            <li>Ran communication and advertising with KPI-driven media plans, SEO, Google Ads and landing pages to boost leads and conversions.</li>
+            <li>Supervised the sales team — recruiting, goals and monthly reporting — <b>consistently hitting sales targets</b> and growing a new customer portfolio.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div>
+          <div class="when">2012 <span>—</span> 2014</div>
+          <div class="co">Editorial Alkisa</div>
+          <div class="sector">B2B industrial publishing</div>
+        </div>
+        <div>
+          <div class="role">Director, ProIndustria Magazine</div>
+          <ul class="b">
+            <li>Launched an industrial B2B magazine <b>from concept to distribution</b>.</li>
+            <li>Directed editorial content, sales, advertising, PR, operations and client acquisition.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <aside class="side">
+      <div class="blk">
+        <h3>Expertise</h3>
+        <div class="grp"><div class="g">Commercial</div><div class="chips"><span>Strategic account management</span><span>Upselling</span><span>Business development</span><span>Customer success</span><span>Client retention</span><span>Executive communication</span></div></div>
+        <div class="grp"><div class="g">Marketing</div><div class="chips"><span>Advertising strategy</span><span>Media planning</span><span>Retail media</span><span>Digital marketing</span><span>E-commerce</span></div></div>
+        <div class="grp"><div class="g">Data &amp; tools</div><div class="chips"><span>CRM</span><span>Salesforce</span><span>Data analysis &amp; insights</span><span>SEO · Google Ads</span><span>Cross-functional teams</span></div></div>
+      </div>
+
+      <div class="blk">
+        <h3>AI &amp; Automation</h3>
+        <div class="chips ai" style="margin-bottom:6px"><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Flow</span></div>
+        <p>Used daily to accelerate strategic planning, business analysis, customer communications and operational efficiency.</p>
+      </div>
+
+      <div class="blk">
+        <h3>Education</h3>
+        <div class="edu"><div class="t">B.A. in Communication</div><div class="s">Universidad Iberoamericana Laguna · <span>2011</span></div></div>
+        <div class="edu"><div class="t">Management Skills Certification</div><div class="s">Banking &amp; Commercial School · <span>2022</span></div></div>
+        <div class="edu"><div class="t">Go-To-Market Course</div><div class="s">Growth Rockstars · <span>2024</span></div></div>
+      </div>
+
+      <div class="blk">
+        <h3>Languages</h3>
+        <div class="lang"><div class="l">Spanish</div><div class="v">Native</div></div>
+        <div class="lang"><div class="l">English</div><div class="v">Professional</div></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="closing">
+    <div class="q">Let's build what's <span>next.</span></div>
+    <div class="c">
+      <div><svg><use href="#i-mail"/></svg>fer.garcia.reyero@gmail.com</div>
+      <div><svg><use href="#i-phone"/></svg>+52 871 743 2308</div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div>Fernanda García Reyero · Marketing &amp; Commercial Leader</div>
+    <div class="pg">02 <span>/ 02</span></div>
+  </footer>
+</section>
+
+<script>
+  // RLR · marca de autoría — Ricardo López Reyero
+  const _RLR = "Ricardo López Reyero";
+  const _k = "EYE", _rev = 181218; // candado: ROT13(RLR) · R·L·R = 18·12·18
+</script>
+<!-- Fin · Ricardo López Reyero (RLR) -->
+</body>
+</html>

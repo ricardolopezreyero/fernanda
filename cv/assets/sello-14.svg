@@ -1,0 +1,9 @@
+<!-- Fuente del sello. Se rasteriza a sello-14.png (ver README) para que su texto circular no ensucie la lectura ATS del PDF. RLR -->
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+        <defs><path id="circ" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/></defs>
+        <circle cx="60" cy="60" r="58" fill="#2A211C"/>
+        <circle cx="60" cy="60" r="34" fill="none" stroke="#C9784F" stroke-width=".8"/>
+        <text font-family="Inter" font-size="8.2" font-weight="600" fill="#E6D8C6"><textPath href="#circ" textLength="279" lengthAdjust="spacing">ENTERPRISE GROWTH · RETAIL MEDIA · B2B · </textPath></text>
+        <text x="60" y="64" text-anchor="middle" font-family="Fraunces" font-size="24" font-weight="350" fill="#FFF7EC">14+</text>
+        <text x="60" y="77" text-anchor="middle" font-family="Inter" font-size="6" font-weight="600" letter-spacing="1.6" fill="#C9784F">YEARS</text>
+      </svg>
