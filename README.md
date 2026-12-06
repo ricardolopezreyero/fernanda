@@ -10,6 +10,7 @@ vamos produciendo (CV, y después lo que siga: LinkedIn, carta de presentación,
 | Carpeta | Qué es |
 |---|---|
 | [`perfil/fernanda.md`](perfil/fernanda.md) | **Expediente vivo**: quién es, trayectoria, números, formación, lectura de su perfil y pendientes. |
+| [`perfil/puesto-ideal.md`](perfil/puesto-ideal.md) | **El puesto que más le pagaría**: Head of Retail Media / Commercial Director, sueldo a pedir, empresas objetivo, brechas. |
 | `perfil/fuentes/` | Material original: su CV 2026 y su foto. |
 | `cv/index.html` | El CV rediseñado en HTML (fuente del PDF). Tipografías locales: Fraunces + Inter. |
 | `cv/exportar.sh` | Genera el PDF con Chrome sin cabeceras y deja copia en `~/Downloads`. |

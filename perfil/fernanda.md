@@ -105,9 +105,11 @@ Coca-Cola, PepsiCo, Nestlé, Heineken, Unilever) y hoy **marketing de una telco 
 
 - **Arco de carrera claro:** de vender y operar medios (editorial, real estate) → servir a la marca desde la agencia (Kellogg's) → vender medios a las marcas (Rappi, retail media) → liderar marketing en tecnología B2B con IA. Es un perfil «puente» entre agencia, marca y plataforma.
 - **Origen lagunero:** estudió en la Ibero Laguna y su teléfono es de Torreón; hoy vive en CDMX.
+- **Puesto de máximo pago:** ver [`puesto-ideal.md`](puesto-ideal.md).
 - **Puestos a los que apunta naturalmente:** Head/Director de Marketing B2B, Retail Media / Commerce Media Lead, Enterprise Account Director, Head of Partnerships, Client Strategy Director en plataformas digitales, telco o tech.
 - **Huecos que vale la pena llenar después:** LinkedIn, números de Directo Telecom (no trae métricas), tamaño de equipos que ha dirigido, presupuesto que ha manejado.
 
 ## Historial de entregables
 
 - 5-dic-2026 · CV rediseñado v1 (2 páginas, inglés) · `cv/index.html` → `entregables/`
+- 5-dic-2026 · Puesto que más le pagaría: **Head of Retail Media / Commercial Director de una red de retail media**, MXN 180K–220K de base · [`puesto-ideal.md`](puesto-ideal.md)
